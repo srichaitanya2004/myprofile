@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website - Hobbies</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Simple styles for the hobbies page */
+        .hobbies-section {
+            padding: 20px;
+        }
+        
+        .hobbies-section h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .hobby-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hobby-category {
+            margin-bottom: 30px;
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .hobby-category h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .hobby-items {
+            list-style-type: none;
+        }
+        
+        .hobby-items li {
+            padding: 8px 0;
+            border-bottom: 1px dotted #bdc3c7;
+            margin-left: 20px;
+        }
+        
+        .hobby-items li:before {
+            content: "• ";
+            color: #3498db;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        
+        .hobby-description {
+            color: #7f8c8d;
+            font-style: italic;
+            margin-top: 5px;
+            margin-left: 25px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Introduction</a></li>
+                <li><a href="academic.html">Academic Details</a></li>
+                <li><a href="hobbies.html" class="active">Hobbies</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hobbies-section">
+            <h1>My Hobbies & Interests</h1>
+            
+            <div class="hobby-list">
+                <div class="hobby-category">
+                    <h2>🎵 Music</h2>
+                    <ul class="hobby-items">
+                        <li>Playing Badminton
+                            <div class="hobby-description">I've been playing Badminton for 2 years</div>
+                        </li>
+                        <li>Listening to Music
+                            <div class="hobby-description">Favorite genres: Bhajans, Romantinc, Motivational, Rock</div>
+                        </li>
+                         
+                    </ul>
+                </div>
+                
+                <div class="hobby-category">
+                    <h2>📚 Reading & Learning</h2>
+                    <ul class="hobby-items">
+                        <li>Chess Books
+                            <div class="hobby-description">Currently reading "End-Game"</div>
+                        </li>
+                        <li>Religious Books
+                            <div class="hobby-description">Currently reading Shrimad Bhagavatam</div>
+                        </li>
+                       
+                    </ul>
+                </div>
+                
+                <div class="hobby-category">
+                    <h2>🏃 Sports & Fitness</h2>
+                    <ul class="hobby-items">
+                        <li>Walking 
+                            <div class="hobby-description">I walk 8km every morning before work</div>
+                        </li>
+                        <li>Badminton
+                            <div class="hobby-description">I play twice a week for enjoyment and learning </div>
+                        </li>
+                       
+                    </ul>
+                </div>
+                
+                
+                
+                <div class="hobby-category">
+                    <h2>💻 Technology</h2>
+                    <ul class="hobby-items">
+                        <li>Personal Coding Projects
+                            <div class="hobby-description">Building small applications in my free time</div>
+                        </li>
+                        <li>Learning New Technologies
+                            <div class="hobby-description">Currently exploring Dart, React and Node.js</div>
+                        </li>
+                        <li>DSA
+                            <div class="hobby-description">Solving Real world Problems </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Sri Chaitanya. All rights reserved.</p>
+    </footer>
+</body>
+</html>
